@@ -1,0 +1,20 @@
+=== Evaluation Metrics ===
+accuracy: 0.9464
+precision: 0.9365
+recall: 0.9575
+f1_score: 0.9469
+roc_auc: 0.9627
+
+Confusion Matrix:
+[[420  29]
+ [ 19 428]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+  Legitimate       0.96      0.94      0.95       449
+    Phishing       0.94      0.96      0.95       447
+
+    accuracy                           0.95       896
+   macro avg       0.95      0.95      0.95       896
+weighted avg       0.95      0.95      0.95       896
